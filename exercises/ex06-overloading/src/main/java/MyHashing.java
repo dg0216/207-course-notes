@@ -65,7 +65,6 @@ public class MyHashing {
    * @return the sum of the characters' numeric codes
    */
   public static int hash(String value) {
-    // TODO: String.toCharArray() may help.
     int total = 0;
     for (int i = 0; i < value.length(); i++) {
       total += value.charAt(i);
